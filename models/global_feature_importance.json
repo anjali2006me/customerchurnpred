@@ -1,0 +1,95 @@
+{
+  "engine": "permutation_importance",
+  "top_features": [
+    {
+      "feature": "tenure_months",
+      "importance_mean": 0.1458892961260176,
+      "importance_std": 0.008881295229697965,
+      "display_name": "Tenure (months)"
+    },
+    {
+      "feature": "contract",
+      "importance_mean": 0.047131110868518594,
+      "importance_std": 0.0033098798962773843,
+      "display_name": "Contract type"
+    },
+    {
+      "feature": "monthly_charges",
+      "importance_mean": 0.03834454229668616,
+      "importance_std": 0.0026494544525399026,
+      "display_name": "Monthly charges"
+    },
+    {
+      "feature": "payment_method",
+      "importance_mean": 0.014790954921355279,
+      "importance_std": 0.0016244803658246433,
+      "display_name": "Payment method"
+    },
+    {
+      "feature": "total_charges",
+      "importance_mean": 0.013110952630646433,
+      "importance_std": 0.0018386906178328836,
+      "display_name": "Total charges to date"
+    },
+    {
+      "feature": "charge_per_service",
+      "importance_mean": 0.012058658253083943,
+      "importance_std": 0.0011384837942911724,
+      "display_name": "Charge per service"
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "importance_mean": 0.011031865907630695,
+      "importance_std": 0.002410923336827546,
+      "display_name": "Average monthly spend"
+    },
+    {
+      "feature": "num_support_calls",
+      "importance_mean": 0.006794725642874866,
+      "importance_std": 0.0009612412715142531,
+      "display_name": "Number of support calls"
+    },
+    {
+      "feature": "dependents",
+      "importance_mean": 0.005588747966548485,
+      "importance_std": 0.0009584804746265644,
+      "display_name": "Has dependents"
+    },
+    {
+      "feature": "tech_support",
+      "importance_mean": 0.004558376388518512,
+      "importance_std": 0.001270841304301956,
+      "display_name": "Tech support subscription"
+    },
+    {
+      "feature": "online_security",
+      "importance_mean": 0.004150343874769771,
+      "importance_std": 0.0010703115262952394,
+      "display_name": "Online security subscription"
+    },
+    {
+      "feature": "partner",
+      "importance_mean": 0.0024627357148353513,
+      "importance_std": 0.0004883320144592974,
+      "display_name": "Has partner"
+    },
+    {
+      "feature": "senior_citizen",
+      "importance_mean": 0.0022725889841958696,
+      "importance_std": 0.000878795190950262,
+      "display_name": "Senior citizen"
+    },
+    {
+      "feature": "internet_service",
+      "importance_mean": 0.0017645616603343545,
+      "importance_std": 0.0008817039168269435,
+      "display_name": "Internet service type"
+    },
+    {
+      "feature": "gender",
+      "importance_mean": 0.0012299137941833155,
+      "importance_std": 0.00040480723869335716,
+      "display_name": "Gender"
+    }
+  ]
+}

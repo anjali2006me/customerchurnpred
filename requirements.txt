@@ -1,0 +1,13 @@
+# Core (required — pipeline runs fully on these)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+joblib>=1.3
+
+# Dashboard (required to run the Streamlit BI dashboard)
+streamlit>=1.32
+plotly>=5.20
+
+# Optional upgrades (auto-detected; pipeline works without them)
+shap>=0.44          # exact per-customer explanations (TreeExplainer)
+xgboost>=2.0         # stronger gradient boosting model (see NOTE in train_model.py)
